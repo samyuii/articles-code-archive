@@ -1,0 +1,80 @@
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.10 ms  x2.1
+  4,000 keys:     0.24 ms  x2.3
+BadKey
+  1,000 keys:    16.97 ms
+  2,000 keys:    77.82 ms  x4.6
+  4,000 keys:   290.01 ms  x3.7
+Key
+  1,000 keys:     0.09 ms
+  2,000 keys:     0.20 ms  x2.1
+  4,000 keys:     0.45 ms  x2.3
+BadKey
+  1,000 keys:    18.39 ms
+  2,000 keys:    71.59 ms  x3.9
+  4,000 keys:   300.81 ms  x4.2
+Key
+  1,000 keys:     0.06 ms
+  2,000 keys:     0.12 ms  x2.1
+  4,000 keys:     0.27 ms  x2.4
+BadKey
+  1,000 keys:    19.01 ms
+  2,000 keys:    75.84 ms  x4.0
+  4,000 keys:   305.77 ms  x4.0
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.10 ms  x2.0
+  4,000 keys:     0.25 ms  x2.4
+BadKey
+  1,000 keys:    18.06 ms
+  2,000 keys:    72.07 ms  x4.0
+  4,000 keys:   281.13 ms  x3.9
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.10 ms  x2.2
+  4,000 keys:     0.24 ms  x2.3
+BadKey
+  1,000 keys:    17.91 ms
+  2,000 keys:    73.30 ms  x4.1
+  4,000 keys:   260.30 ms  x3.6
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.11 ms  x2.1
+  4,000 keys:     0.26 ms  x2.5
+BadKey
+  1,000 keys:    18.13 ms
+  2,000 keys:    63.95 ms  x3.5
+  4,000 keys:   268.59 ms  x4.2
+Key
+  1,000 keys:     0.09 ms
+  2,000 keys:     0.19 ms  x2.0
+  4,000 keys:     0.47 ms  x2.5
+BadKey
+  1,000 keys:    29.18 ms
+  2,000 keys:    70.17 ms  x2.4
+  4,000 keys:   281.19 ms  x4.0
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.11 ms  x2.1
+  4,000 keys:     0.26 ms  x2.4
+BadKey
+  1,000 keys:    19.47 ms
+  2,000 keys:    73.98 ms  x3.8
+  4,000 keys:   276.47 ms  x3.7
+Key
+  1,000 keys:     0.04 ms
+  2,000 keys:     0.09 ms  x2.0
+  4,000 keys:     0.22 ms  x2.5
+BadKey
+  1,000 keys:    18.96 ms
+  2,000 keys:    71.24 ms  x3.8
+  4,000 keys:   309.01 ms  x4.3
+Key
+  1,000 keys:     0.05 ms
+  2,000 keys:     0.09 ms  x2.0
+  4,000 keys:     0.23 ms  x2.4
+BadKey
+  1,000 keys:    16.85 ms
+  2,000 keys:    69.78 ms  x4.1
+  4,000 keys:   279.65 ms  x4.0

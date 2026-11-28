@@ -1,0 +1,170 @@
+== run 1
+has_clash
+    1,000 items:    28.5 ms
+    2,000 items:   119.0 ms  x4.2
+    4,000 items:   495.7 ms  x4.2
+photos_to_upload
+    1,000 items:     4.1 ms
+    2,000 items:    19.6 ms  x4.8
+    4,000 items:    71.0 ms  x3.6
+has_clash_sorted
+   50,000 items:    19.1 ms
+  100,000 items:    42.9 ms  x2.2
+  200,000 items:   102.3 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     5.1 ms
+  100,000 items:    11.8 ms  x2.3
+  200,000 items:    27.5 ms  x2.3
+== run 2
+has_clash
+    1,000 items:    28.3 ms
+    2,000 items:   117.3 ms  x4.1
+    4,000 items:   478.2 ms  x4.1
+photos_to_upload
+    1,000 items:     4.2 ms
+    2,000 items:    17.9 ms  x4.3
+    4,000 items:    70.0 ms  x3.9
+has_clash_sorted
+   50,000 items:    19.1 ms
+  100,000 items:    43.5 ms  x2.3
+  200,000 items:    98.9 ms  x2.3
+photos_to_upload_fast
+   50,000 items:     4.7 ms
+  100,000 items:    11.5 ms  x2.4
+  200,000 items:    28.5 ms  x2.5
+== run 3
+has_clash
+    1,000 items:    26.9 ms
+    2,000 items:   117.4 ms  x4.4
+    4,000 items:   469.5 ms  x4.0
+photos_to_upload
+    1,000 items:     3.9 ms
+    2,000 items:    17.6 ms  x4.5
+    4,000 items:    71.6 ms  x4.1
+has_clash_sorted
+   50,000 items:    18.4 ms
+  100,000 items:    43.1 ms  x2.3
+  200,000 items:   104.1 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     5.2 ms
+  100,000 items:    11.5 ms  x2.2
+  200,000 items:    27.9 ms  x2.4
+== run 4
+has_clash
+    1,000 items:    28.6 ms
+    2,000 items:   116.1 ms  x4.1
+    4,000 items:   483.1 ms  x4.2
+photos_to_upload
+    1,000 items:     4.2 ms
+    2,000 items:    16.8 ms  x4.0
+    4,000 items:    69.8 ms  x4.1
+has_clash_sorted
+   50,000 items:    19.4 ms
+  100,000 items:    41.8 ms  x2.2
+  200,000 items:   100.1 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     4.7 ms
+  100,000 items:    11.3 ms  x2.4
+  200,000 items:    26.8 ms  x2.4
+== run 5
+has_clash
+    1,000 items:    28.6 ms
+    2,000 items:   117.5 ms  x4.1
+    4,000 items:   489.2 ms  x4.2
+photos_to_upload
+    1,000 items:     4.0 ms
+    2,000 items:    18.2 ms  x4.5
+    4,000 items:    70.6 ms  x3.9
+has_clash_sorted
+   50,000 items:    18.7 ms
+  100,000 items:    42.4 ms  x2.3
+  200,000 items:   107.6 ms  x2.5
+photos_to_upload_fast
+   50,000 items:     4.9 ms
+  100,000 items:    13.3 ms  x2.7
+  200,000 items:    27.2 ms  x2.0
+== run 6
+has_clash
+    1,000 items:    27.8 ms
+    2,000 items:   119.0 ms  x4.3
+    4,000 items:   512.8 ms  x4.3
+photos_to_upload
+    1,000 items:     4.0 ms
+    2,000 items:    16.7 ms  x4.2
+    4,000 items:    68.1 ms  x4.1
+has_clash_sorted
+   50,000 items:    18.8 ms
+  100,000 items:    42.8 ms  x2.3
+  200,000 items:   102.7 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     4.9 ms
+  100,000 items:    11.9 ms  x2.4
+  200,000 items:    28.2 ms  x2.4
+== run 7
+has_clash
+    1,000 items:    29.0 ms
+    2,000 items:   118.3 ms  x4.1
+    4,000 items:   501.1 ms  x4.2
+photos_to_upload
+    1,000 items:     4.2 ms
+    2,000 items:    18.4 ms  x4.4
+    4,000 items:    68.9 ms  x3.7
+has_clash_sorted
+   50,000 items:    19.4 ms
+  100,000 items:    43.1 ms  x2.2
+  200,000 items:   102.3 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     4.8 ms
+  100,000 items:    11.5 ms  x2.4
+  200,000 items:    27.3 ms  x2.4
+== run 8
+has_clash
+    1,000 items:    27.8 ms
+    2,000 items:   116.1 ms  x4.2
+    4,000 items:   488.1 ms  x4.2
+photos_to_upload
+    1,000 items:     4.3 ms
+    2,000 items:    16.9 ms  x3.9
+    4,000 items:    67.5 ms  x4.0
+has_clash_sorted
+   50,000 items:    18.7 ms
+  100,000 items:    42.5 ms  x2.3
+  200,000 items:   101.3 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     4.8 ms
+  100,000 items:    11.9 ms  x2.5
+  200,000 items:    28.3 ms  x2.4
+== run 9
+has_clash
+    1,000 items:    28.3 ms
+    2,000 items:   120.3 ms  x4.3
+    4,000 items:   490.1 ms  x4.1
+photos_to_upload
+    1,000 items:     4.3 ms
+    2,000 items:    17.6 ms  x4.1
+    4,000 items:    70.3 ms  x4.0
+has_clash_sorted
+   50,000 items:    18.7 ms
+  100,000 items:    42.6 ms  x2.3
+  200,000 items:    99.0 ms  x2.3
+photos_to_upload_fast
+   50,000 items:     4.6 ms
+  100,000 items:    11.1 ms  x2.4
+  200,000 items:    40.4 ms  x3.7
+== run 10
+has_clash
+    1,000 items:    28.9 ms
+    2,000 items:   116.1 ms  x4.0
+    4,000 items:   484.1 ms  x4.2
+photos_to_upload
+    1,000 items:     4.0 ms
+    2,000 items:    16.0 ms  x4.0
+    4,000 items:    69.2 ms  x4.3
+has_clash_sorted
+   50,000 items:    18.5 ms
+  100,000 items:    42.3 ms  x2.3
+  200,000 items:   101.3 ms  x2.4
+photos_to_upload_fast
+   50,000 items:     5.0 ms
+  100,000 items:    11.7 ms  x2.3
+  200,000 items:    26.8 ms  x2.3

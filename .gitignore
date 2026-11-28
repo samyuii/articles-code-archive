@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.so
+*.o
+a.out
+# made when you run the examples
+cert.pem
+key.pem
+recipes/
+quick_sort.py
+report.py
+loop.py
+safe.py
+unsorted.py

@@ -1,0 +1,4 @@
+214 -> 6  422 -> 7  302 -> 0
+delete 422 by emptying its slot, then find 302: None
+delete 422 with a 'deleted' marker, then find 302: 0
+a new key can reuse the marked slot: 118 -> 7 | find 302: 0
