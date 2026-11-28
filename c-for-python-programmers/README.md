@@ -50,19 +50,9 @@ Ubuntu 24.04.5 LTS (Linux 6.18, x86_64). The tools printed:
 ```console
 $ python3 --version
 Python 3.13.18
-$ gcc --version 
+$ gcc --version | head -n 1
 gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
-Copyright (C) 2023 Free Software Foundation, Inc.
-This is free software; see the source for copying conditions.  There is NO
-warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-$  head -n 1
-
-$ clang --version 
+$ clang --version | head -n 1
 Ubuntu clang version 18.1.3 (1ubuntu1)
-Target: x86_64-pc-linux-gnu
-Thread model: posix
-InstalledDir: /usr/bin
-$  head -n 1
-
 ```
 
